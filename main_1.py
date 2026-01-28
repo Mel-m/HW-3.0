@@ -20,5 +20,14 @@ class Pet:
         self.weight = weight
         self.has_vaccine = has_vaccine
 
+    def eat(self, food: str) -> None:
+        pass
+
+    def play(self, toy: str) -> None:
+        pass
+
+    def sleep(self, place: str) -> None:
+        pass
+
 
 
